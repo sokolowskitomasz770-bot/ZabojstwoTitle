@@ -1,0 +1,6 @@
+name: ZabojstwoTitle
+version: '${project.version}'
+main: pl.zabojstwo.KillTitlePlugin
+api-version: '1.21'
+description: Pokazuje napis ZABÓJSTWO i nick zabitego gracza na środku ekranu.
+author: Ty
